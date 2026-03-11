@@ -1,0 +1,25 @@
+{
+  "name": "nomad-secrets-provider-bws",
+  "version": "1.0.0",
+  "description": "",
+  "main": "nomad-bws.ts",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "nomad-bws": "./nomad-bws.ts"
+  },
+  "scripts": {
+    "start": "node --env-file=.env nomad-bws.ts",
+    "test:fingerprint": "node nomad-bws.ts fingerprint",
+    "test:fetch": "node --env-file=.env.local nomad-bws.ts fetch",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@bitwarden/sdk-napi": "^1.0.0",
+    "@types/node": "^25.4.0",
+    "typescript": "^5.9.3"
+  }
+}
