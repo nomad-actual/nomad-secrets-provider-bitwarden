@@ -62,7 +62,7 @@ typings/
 .yarn-integrity
 
 # dotenv environment variables file
-.env*
+.env
 .bw_state
 
 # vs code ignore
